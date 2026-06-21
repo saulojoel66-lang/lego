@@ -3,9 +3,10 @@
  * Imprime "Olá, mundo!" e retorna 0.
  */
 
-#include <stdio.h>
+#include "greeter.h"
 
-int main(void) {
-    printf("Olá, mundo!\n");
+int main(void)
+{
+    greeter_print(NULL);
     return 0;
 }
